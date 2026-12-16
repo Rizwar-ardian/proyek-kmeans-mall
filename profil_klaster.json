@@ -1,0 +1,42 @@
+{
+  "0": {
+    "nama": "Impulsif",
+    "saran": "Pendapatan rendah tapi belanja tinggi: flash sale, bundling, cashback kecil.",
+    "pusat_income": 25.73,
+    "pusat_spending": 79.36,
+    "jumlah": 22,
+    "rata2_umur": 25.3
+  },
+  "1": {
+    "nama": "Sultan",
+    "saran": "Pendapatan & belanja tinggi: layanan VIP dan penawaran eksklusif.",
+    "pusat_income": 86.54,
+    "pusat_spending": 82.13,
+    "jumlah": 39,
+    "rata2_umur": 32.7
+  },
+  "2": {
+    "nama": "Hemat",
+    "saran": "Pendapatan rendah & belanja rendah: voucher kecil dan promo harga hemat.",
+    "pusat_income": 26.3,
+    "pusat_spending": 20.91,
+    "jumlah": 23,
+    "rata2_umur": 45.2
+  },
+  "3": {
+    "nama": "Potensial",
+    "saran": "Pendapatan tinggi tapi belanja rendah: promo personal dan produk premium.",
+    "pusat_income": 88.2,
+    "pusat_spending": 17.11,
+    "jumlah": 35,
+    "rata2_umur": 41.1
+  },
+  "4": {
+    "nama": "Standar",
+    "saran": "Pendapatan & belanja sedang: program poin dan promo reguler.",
+    "pusat_income": 55.3,
+    "pusat_spending": 49.52,
+    "jumlah": 81,
+    "rata2_umur": 42.7
+  }
+}
